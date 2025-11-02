@@ -1,0 +1,4 @@
+D:/programming projects/CLion_project/arduino_programme/cmake-build-debug/CMakeFiles/arduino_programme.dir
+D:/programming projects/CLion_project/arduino_programme/cmake-build-debug/CMakeFiles/jasmine.dir
+D:/programming projects/CLion_project/arduino_programme/cmake-build-debug/CMakeFiles/edit_cache.dir
+D:/programming projects/CLion_project/arduino_programme/cmake-build-debug/CMakeFiles/rebuild_cache.dir
